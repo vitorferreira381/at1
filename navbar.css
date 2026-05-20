@@ -1,0 +1,87 @@
+.navbar-container {
+    position: fixed;
+    top: 20px;
+    left: 20px;
+    width: 60px;
+    height: 60px;
+    background: rgba(255, 255, 255, 0.457);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 8px;
+    overflow: hidden;
+    transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+    z-index: 100;
+}
+.navbar-container:hover {
+    width: 200px;
+    height: 210px;
+    background: rgba(255, 255, 255, 0.2);
+}
+.navbar-content {
+    display: flex;
+    flex-direction: column;
+    padding: 0;
+}
+.top-section {
+    display: flex;
+    align-items: center;
+    height: 60px;
+}
+.nav-square {
+    min-width: 60px;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.nav-square img {
+    width: 40px;
+    height: 40px;
+    border-radius: 4px;
+}
+.nav-rectangle {
+    opacity: 0;
+    white-space: nowrap;
+    transition: opacity 0.3s ease;
+    padding-left: 10px;
+}
+.navbar-container:hover .nav-rectangle {
+    opacity: 1;
+}
+.nav-rectangle img {
+    height: 40px;
+    width: 120px;
+    object-fit: cover;
+    border-radius: 4px;
+}
+.bottom-section {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 20px 10px;
+    opacity: 0;
+    transform: translateY(10px);
+    transition: all 0.4s ease 0.2s;
+}
+.navbar-container:hover .bottom-section {
+    opacity: 1;
+    transform: translateY(0);
+}
+.nav-btn {
+    background: rgba(255, 255, 255, 0.815);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    color: rgb(0, 0, 0);
+    padding: 8px;
+    cursor: pointer;
+    border-radius: 4px;
+    text-decoration: none;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background 0.3s,transform 0.3s ease;
+}
+.nav-btn:hover {
+    background: hsl(0, 97%, 38%);
+    transform: scale(1.1) translateY(-5px);
+}
